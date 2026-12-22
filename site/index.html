@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meme Server: every meme, served hot</title>
+<meta name="description" content="Friends send memes. Meme Server gives each one a page of its own on your home server, then remixes it into stickers, GIFs and posts in the right size.">
+<meta name="theme-color" content="#F2A59D">
+<meta property="og:title" content="Meme Server: every meme, served hot">
+<meta property="og:description" content="A page for every meme your friends send, and a Studio that sends them back funnier. Self-hosted.">
+<meta property="og:image" content="https://openvibes.github.io/meme-server/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#pages">Skip to content</a>
+<canvas id="noodle" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/icon.svg" width="38" height="38" alt=""><span>Meme Server</span></a>
+  <nav aria-label="Sections"><a href="#pages">Pages</a><a href="#studio">Studio</a><a href="#sizes">Sizes</a><a href="#models">Models</a><a href="#install">Install</a></nav>
+  <a class="btn small repo" href="https://github.com/OpenVibes/meme-server">GitHub</a>
+  <a class="btn small open-app" href="/app/" hidden>Open the app</a>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Meme Server">
+  <div class="wall" aria-hidden="true"></div>
+  <svg class="skin" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-9 -9H64C86 0 97.4 20 98 54C98.4 78 97 100 94 116H-9Z"/></svg>
+  <div class="hero-text">
+    <h1>Every meme, served&nbsp;hot.</h1>
+    <p class="lede">Friends send memes. Meme Server gives each one a page of its own, on a machine you own, then helps you send it back funnier.</p>
+    <p class="actions"><button class="btn" id="feed" type="button">Feed it a meme</button><a class="btn plain" href="#install">Install it</a></p>
+  </div>
+  <svg class="face" viewBox="0 0 900 900" role="img" aria-label="Slurp, a round pink creature, eating noodles">
+    <g id="cheeks" fill="#E8695F" opacity=".5"><ellipse cx="118" cy="452" rx="84" ry="60"/><ellipse cx="800" cy="430" rx="84" ry="60"/></g>
+    <g class="eyeball" data-x="196" data-y="286"><ellipse cx="196" cy="286" rx="84" ry="92" fill="#3A2317"/><g class="glint"><circle cx="222" cy="250" r="34" fill="#fff"/><circle cx="166" cy="326" r="14" fill="#fff" opacity=".85"/></g></g>
+    <g class="eyeball" data-x="704" data-y="262"><ellipse cx="704" cy="262" rx="84" ry="92" fill="#3A2317"/><g class="glint"><circle cx="730" cy="226" r="34" fill="#fff"/><circle cx="674" cy="302" r="14" fill="#fff" opacity=".85"/></g></g>
+    <g id="mouth"><ellipse cx="450" cy="440" rx="104" ry="62" fill="#3A2317"/><path d="M382 466Q450 506 518 466Q486 446 450 446Q414 446 382 466Z" fill="#E8695F"/></g>
+    <g id="strands" fill="none" stroke-linecap="round"></g>
+    <g fill="none" stroke="#3A2317" stroke-width="20" stroke-linecap="round"><path d="M322 410Q308 440 324 470"/><path d="M578 410Q592 440 576 470"/></g>
+    <g fill="#3A2317"><circle cx="286" cy="520" r="11"/><circle cx="612" cy="372" r="10"/><circle cx="262" cy="566" r="8"/><circle cx="640" cy="540" r="9"/></g>
+    <g id="sticks" stroke-linecap="round" fill="none"><path d="M352 640L900 520" stroke="#3A2317" stroke-width="50"/><path d="M352 640L900 520" stroke="#B4896A" stroke-width="22"/><path d="M356 690L900 440" stroke="#3A2317" stroke-width="50"/><path d="M356 690L900 440" stroke="#C9A27E" stroke-width="22"/>
+      <path d="M716 622C692 556 734 500 790 508C850 518 872 588 838 640C806 684 736 680 716 622Z" fill="#F2A59D" stroke="#3A2317" stroke-width="26"/></g>
+  </svg>
+  <svg class="heap" viewBox="0 0 1440 190" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g id="heap" fill="none" stroke-linecap="round"></g></svg>
+  <div class="tray" id="tray" role="group" aria-label="Memes to feed"></div>
+  <p class="hint">Drag one to its mouth. Or tap it.</p>
+  <article class="plate" id="plate" hidden aria-live="polite"><button class="close" type="button" aria-label="Close">&times;</button><div class="plate-pic"><img alt="" width="640" height="640"></div><h2></h2><p class="who"></p><a class="btn small" href="#pages">See its page</a></article>
+</section>
+
+<section class="band cream" id="pages" aria-label="Pages">
+  <div class="rim" aria-hidden="true"><i></i><i></i><i></i></div>
+  <span class="n" style="left:86%;top:-10px"></span><span class="n" style="left:95%;top:30%"></span><span class="n" style="left:60%;top:97%"></span>
+  <div class="wrap">
+    <div class="intro"><h2>One meme, one page.</h2><p>The picture, who sent it, when, and the story behind it. The colours come from the meme itself, so no two pages look alike. Pick one.</p></div>
+    <div class="tiles" id="tiles" role="tablist" aria-label="Meme pages"></div>
+    <article class="page" id="page" role="tabpanel" aria-live="polite">
+      <div class="page-art"><div class="page-frame"><img class="page-bg" alt="" width="640" height="640"></div><img class="page-cut" alt="" width="640" height="640"></div>
+      <div class="page-text"><h3></h3><p class="who"></p><blockquote></blockquote><p class="about"></p><ul class="tags"></ul></div>
+    </article>
+    <p class="aside">Off your network? <b>Take the page with you</b> packs it into one file a friend can open anywhere.</p>
+  </div>
+</section>
+
+<section class="band cocoa" id="studio" aria-label="Studio">
+  <span class="n" style="left:4%;top:22%"></span><span class="n" style="left:3%;top:74%"></span><span class="n" style="left:40%;top:99%"></span>
+  <div class="wrap studio">
+    <div class="stage"><canvas id="toy" width="720" height="720" aria-label="Your remix"></canvas><button class="btn small" id="keep" type="button">Keep this one</button></div>
+    <div class="knobs">
+      <h2>Make it better. Or&nbsp;worse.</h2>
+      <p>The Studio does captions, cutouts, backgrounds, 26 effects and 22 ways to move. This is a small one; it runs right here in the page.</p>
+      <label>Top<input id="t-top" maxlength="42" value="me: one more meme"></label>
+      <label>Bottom<input id="t-bottom" maxlength="42" value="also me, 3 am"></label>
+      <fieldset id="k-bg"><legend>Background</legend></fieldset>
+      <fieldset id="k-fx"><legend>Effect</legend></fieldset>
+      <fieldset id="k-mv"><legend>Move</legend></fieldset>
+    </div>
+  </div>
+</section>
+
+<section class="band noodle" id="sizes" aria-label="Sizes">
+  <span class="n" style="left:97%;top:16%"></span><span class="n" style="left:94%;top:84%"></span><span class="n" style="left:50%;top:99%"></span>
+  <div class="wrap sizes">
+    <div class="intro"><h2>Fits wherever it&rsquo;s&nbsp;going.</h2><p>Make it once, tick the places, and each one gets a file it accepts. A sticker that must stay under 100 KB stays under 100 KB.</p>
+      <div class="places" id="places" role="tablist" aria-label="Places"></div></div>
+    <div class="shape-box"><div class="shape" id="shape"><img src="assets/memes/potato-laptop.webp" alt="A worried potato at a laptop" width="640" height="640"><b class="cap">deploying on friday</b></div><p id="shape-note" aria-live="polite"></p></div>
+  </div>
+</section>
+
+<section class="band pink" id="models" aria-label="Models">
+  <span class="n" style="left:3%;top:20%"></span><span class="n" style="left:6%;top:86%"></span><span class="n" style="left:62%;top:99%"></span>
+  <div class="wrap models">
+    <div class="clip"><img id="clip-still" src="assets/clip-still.webp" alt="A cartoon cat shaped like a loaf of bread" width="640" height="640"><video id="clip" muted loop playsinline preload="none" width="640" height="640" poster="assets/clip-still.webp"><source src="assets/clip.mp4" type="video/mp4"></video>
+      <p class="prompt"><span id="prompt"></span></p></div>
+    <div class="intro"><h2>Tell it what to do.</h2>
+      <p>Type a few words and an open video model draws the frames, on your own GPU. Captions go on afterwards, so the letters stay sharp.</p>
+      <p>Everything it needs comes with it:</p>
+      <dl class="parts"><div><dt>BiRefNet</dt><dd>cuts it out</dd></div><div><dt>Depth Anything</dt><dd>finds what is near and far, for the 3D sway</dd></div><div><dt>FastWan 2.2</dt><dd>makes it move</dd></div><div><dt>LaMa</dt><dd>wipes off the old caption</dd></div><div><dt>Real-ESRGAN</dt><dd>saves the 266-pixel ones</dd></div></dl>
+      <p class="fine">No subscription, no upload, no watermark. A laptop GPU is enough; without one, everything but these five still works.</p></div>
+  </div>
+</section>
+
+<section class="band cream phone-band" id="phone" aria-label="Phone">
+  <span class="n" style="left:96%;top:30%"></span><span class="n" style="left:90%;top:90%"></span><span class="n" style="left:34%;top:99%"></span>
+  <div class="wrap phone">
+    <div class="intro"><h2>Share&nbsp;it. Pick&nbsp;a&nbsp;friend. Done.</h2><p>On Android, Meme Server sits in the share sheet. The meme lands on its own page before you are back in the chat, and goes out again as a real sticker, a story or a plain picture.</p>
+      <p class="actions"><a class="btn repo" href="https://github.com/OpenVibes/meme-server/releases/latest/download/MemeServer-android.apk">Get the Android app</a></p></div>
+    <div class="phones" id="phones">
+      <img src="assets/phone-shelf.webp" width="560" height="1250" loading="lazy" alt="The app's shelf: memes in two columns, each with the friend who sent it">
+      <img src="assets/phone-page.webp" width="560" height="1250" loading="lazy" alt="A meme's own page in the app: a duck hugging a baguette, on a page coloured like it">
+      <img src="assets/phone-serve.webp" width="560" height="1250" loading="lazy" alt="The Serve screen: the same meme at the size of each app, three of them ticked">
+    </div>
+  </div>
+</section>
+
+<section class="band cocoa" id="install" aria-label="Install">
+  <span class="n" style="left:5%;top:30%"></span><span class="n" style="left:4%;top:80%"></span><span class="n" style="left:50%;top:99%"></span>
+  <div class="wrap install">
+    <div class="intro"><h2>Put a bowl under your desk.</h2><p>One Docker project. SQLite, plain folders, no cloud account. Agents get in through MCP with a key you can take back.</p></div>
+    <ol>
+      <li><h3>Get it</h3><pre><code>git clone https://github.com/OpenVibes/meme-server
+cd meme-server/server</code></pre></li>
+      <li><h3>Start it</h3><pre><code>docker compose up -d --build
+# with an NVIDIA GPU, for the models:
+docker compose --profile gpu up -d --build</code></pre></li>
+      <li><h3>Make your account</h3><pre><code>open http://my-server:8740/app/</code></pre></li>
+    </ol>
+    <p class="fine">It speaks plain HTTP, so keep it on Tailscale, WireGuard or your own network. The first account is the owner; after that, sign-ups close.</p>
+  </div>
+</section>
+
+<footer class="band pink end" aria-label="End">
+  <span class="n" style="left:50%;top:34%"></span>
+  <div class="wrap"><img src="assets/slurp-empty.svg" alt="Slurp looks into an empty bowl" width="330" height="370"><h2>Bowl&rsquo;s empty. Send&nbsp;another.</h2>
+  <p class="actions"><a class="btn" href="#top" id="again">Feed it again</a><a class="btn plain repo" href="https://github.com/OpenVibes/meme-server">See the code</a></p>
+  <p class="fine">MIT licensed. Part of <a href="https://servewell.site/">the Server Project</a> by OpenVibes. Every meme on this page was drawn for it.</p></div>
+</footer>
+</main>
+<noscript><style>.tray,.plate,.knobs label,.knobs fieldset,#keep{display:none}</style></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>

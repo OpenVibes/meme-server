@@ -1,0 +1,152 @@
+[
+ {
+  "file": "cat-loaf.png",
+  "title": "Fully loafed",
+  "friend": "Maya",
+  "source": "whatsapp",
+  "note": "He has been like this since lunch.",
+  "mood": "deadpan",
+  "tags": [
+   "cat",
+   "mood"
+  ],
+  "about": "An orange cat folded into a perfect loaf stares ahead with half-closed eyes.",
+  "words": "",
+  "days_ago": 0
+ },
+ {
+  "file": "duck-bread.png",
+  "title": "Duck with a plan",
+  "friend": "Leo",
+  "source": "instagram",
+  "note": "Do not ask where the bread came from.",
+  "mood": "smug",
+  "tags": [
+   "duck",
+   "bread"
+  ],
+  "about": "A white duck hugs a baguette longer than itself against yellow rays.",
+  "words": "",
+  "days_ago": 3
+ },
+ {
+  "file": "burnt-toast.png",
+  "title": "Toast, medium well",
+  "friend": "Sara",
+  "source": "whatsapp",
+  "note": "Me after one meeting.",
+  "mood": "fried",
+  "tags": [
+   "toast",
+   "monday"
+  ],
+  "about": "A slice of toast burnt black in the middle, wide-eyed and still smoking.",
+  "words": "",
+  "days_ago": 6
+ },
+ {
+  "file": "potato-laptop.png",
+  "title": "Potato ships on Friday",
+  "friend": "Tom",
+  "source": "discord",
+  "note": "Works on my potato.",
+  "mood": "worried",
+  "tags": [
+   "work",
+   "potato"
+  ],
+  "about": "A sweating potato looks over a laptop late at night, coffee beside it.",
+  "words": "",
+  "days_ago": 9
+ },
+ {
+  "file": "ghost-desk.png",
+  "title": "The cloud, located",
+  "friend": "Ivy",
+  "source": "telegram",
+  "note": "Found it. It was under the desk.",
+  "mood": "spooky",
+  "tags": [
+   "server",
+   "ghost"
+  ],
+  "about": "A small ghost hides under a desk while a terminal glows above.",
+  "words": "",
+  "days_ago": 12
+ },
+ {
+  "file": "frog-umbrella.png",
+  "title": "It is Wednesday somewhere",
+  "friend": "Maya",
+  "source": "reddit",
+  "note": "Rain day energy.",
+  "mood": "resigned",
+  "tags": [
+   "frog",
+   "rain"
+  ],
+  "about": "A frog stands in the rain under a red umbrella with a completely flat mouth.",
+  "words": "",
+  "days_ago": 15
+ },
+ {
+  "file": "sad-sock.png",
+  "title": "Lost my other half",
+  "friend": "Sara",
+  "source": "whatsapp",
+  "note": "The dryer took him.",
+  "mood": "tragic",
+  "tags": [
+   "sock",
+   "laundry"
+  ],
+  "about": "A single striped sock sheds one tear on a dotted pink background.",
+  "words": "",
+  "days_ago": 18
+ },
+ {
+  "file": "pigeon-coffee.png",
+  "title": "Pigeon before coffee",
+  "friend": "Leo",
+  "source": "x",
+  "note": "Coo later. Coffee now.",
+  "mood": "grumpy",
+  "tags": [
+   "pigeon",
+   "coffee"
+  ],
+  "about": "A frowning pigeon clutches a large takeaway coffee at sunrise.",
+  "words": "",
+  "days_ago": 21
+ },
+ {
+  "file": "cactus-hug.png",
+  "title": "Free hugs, terms apply",
+  "friend": "Ivy",
+  "source": "instagram",
+  "note": "He means well.",
+  "mood": "hopeful",
+  "tags": [
+   "cactus",
+   "hug"
+  ],
+  "about": "A smiling cactus with a flower on its head holds both arms up for a hug.",
+  "words": "",
+  "days_ago": 24
+ },
+ {
+  "file": "server-nap.png",
+  "title": "Load balancer",
+  "friend": "Tom",
+  "source": "discord",
+  "note": "Uptime: 14 naps.",
+  "mood": "sleepy",
+  "tags": [
+   "cat",
+   "server"
+  ],
+  "about": "A grey cat sleeps on top of a warm server rack with green lights.",
+  "words": "",
+  "days_ago": 27
+ }
+]

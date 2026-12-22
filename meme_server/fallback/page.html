@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ meme.title }}</title>
+<style>
+body { margin: 0; padding: 8vh 6vw; background: {{ theme.bg }}; color: {{ theme.ink }}; font: 1.1rem/1.5 system-ui, sans-serif; text-align: center; }
+h1 { font-size: clamp(2rem, 8vw, 4.5rem); line-height: 1; margin: 0 0 1rem; }
+img, video { max-width: 100%; max-height: 70vh; border-radius: 12px; }
+p { color: {{ theme.accent }}; }
+</style>
+</head>
+<body>
+<h1>{{ meme.title }}</h1>
+{% if meme.kind == "video" %}<video src="{{ asset(meme.urls.show) }}" controls autoplay muted loop playsinline></video>
+{% else %}<img src="{{ asset(meme.urls.show) }}" alt="{{ meme.about }}">{% endif %}
+<p>{{ meme.note }}</p>
+{% for v in versions %}<img src="{{ asset(v.urls.card) }}" alt="{{ v.name }}">
+{% endfor %}
+</body>
+</html>

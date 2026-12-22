@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made from brand/icon-mono.svg by make-art.py. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="512" android:viewportHeight="512">
+    <group android:translateX="-0" android:translateY="-0">
+        <group android:translateX="118" android:translateY="122" android:scaleX="0.54" android:scaleY="0.54">
+            <path android:pathData="M172 276a84 34 0 1 0 168 0a84 34 0 1 0 -168 0Z" android:fillColor="#FFFFFF" />
+            <path android:pathData="M66 172a50 56 0 1 0 100 0a50 56 0 1 0 -100 0Z" android:fillColor="#FFFFFF" />
+            <path android:pathData="M346 172a50 56 0 1 0 100 0a50 56 0 1 0 -100 0Z" android:fillColor="#FFFFFF" />
+            <path android:pathData="M206 330C184 366 228 404 200 450" android:strokeColor="#FFFFFF" android:strokeWidth="30" android:strokeLineCap="round" android:strokeLineJoin="miter" />
+            <path android:pathData="M306 330C328 366 284 404 312 450" android:strokeColor="#FFFFFF" android:strokeWidth="30" android:strokeLineCap="round" android:strokeLineJoin="miter" />
+            <path android:pathData="M256 330C238 366 274 404 256 450" android:strokeColor="#FFFFFF" android:strokeWidth="30" android:strokeLineCap="round" android:strokeLineJoin="miter" />
+        </group>
+    </group>
+</vector>

@@ -1,0 +1,65 @@
+# Meme Server. Settings go in server/.env (copy .env.example); the file is optional.
+name: meme-server
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    image: meme-server-api
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 25s
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    # Host networking, so Ollama and the models service are reached on 127.0.0.1. It listens on MEMESERVER_HOST:MEMESERVER_PORT
+    # (0.0.0.0:8740 by default) over plain HTTP: keep it on a private network such as Tailscale or WireGuard, and
+    # firewall the port from the internet.
+    network_mode: host
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MEMESERVER_DATA: /data
+      MEMESERVER_STORE: /store
+    volumes:
+      - data:/data                                  # database, secret key, the token for the models service
+      - ${MEMESERVER_STORE_HOST:-./store}:/store    # the memes, in readable folders
+
+  # The open models, for cutouts, depth, bigger pictures, erased words, clips and backgrounds. Needs an NVIDIA GPU:
+  #   docker compose --profile gpu up -d --build     (or COMPOSE_PROFILES=gpu in .env)
+  models:
+    profiles: [gpu]
+    build:
+      context: ../models
+    image: meme-server-models
+    restart: unless-stopped
+    depends_on: [api]                               # it makes models.token
+    init: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    network_mode: host
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MEMESERVER_MODELS_HOST: 127.0.0.1             # only this machine
+      MEMESERVER_MODELS_PORT: "8745"
+      MEMESERVER_MODELS_TOKEN_FILE: /data/models.token
+    volumes:
+      - models:/models                              # the weights, downloaded once
+      - data:/data:ro                               # for models.token
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+volumes:
+  data:
+    name: memeserver_data
+  models:
+    name: memeserver_models

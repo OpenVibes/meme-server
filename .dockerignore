@@ -1,0 +1,16 @@
+.git
+.venv*
+.tmp
+**/__pycache__
+**/.DS_Store
+*.egg-info
+.pytest_cache
+.ruff_cache
+android
+docs
+brand
+models
+store
+data
+server/.env
+server/store

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made from brand/slurp-empty.svg by make-art.py. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp" android:height="179.2dp"
+    android:viewportWidth="550" android:viewportHeight="616">
+    <group android:translateX="-30" android:translateY="10">
+        <path android:pathData="M300 92C292 62 262 40 226 40C232 74 262 96 300 92Z" android:fillColor="#5E9E3A" android:strokeColor="#462B1C" android:strokeWidth="13" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M300 92C300 52 326 22 366 16C370 58 342 92 300 92Z" android:fillColor="#8CCB5E" android:strokeColor="#462B1C" android:strokeWidth="13" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M86 446C52 286 126 92 302 86C482 82 556 292 514 446C500 520 424 546 300 546C178 546 102 520 86 446Z" android:fillColor="#F2A59D" />
+        <path android:pathData="M514 446C500 520 424 546 300 546C178 546 102 520 86 446C84 436 82 426 81 416C110 480 190 504 300 504C410 504 492 480 519 416C518 426 516 436 514 446Z" android:fillColor="#E58A82" android:fillAlpha="0.55" />
+        <path android:pathData="M150 190C172 152 200 132 232 122" android:strokeColor="#FFFFFF" android:strokeWidth="15" android:strokeLineCap="round" android:strokeLineJoin="miter" android:strokeAlpha="0.5" />
+        <path android:pathData="M86 446C52 286 126 92 302 86C482 82 556 292 514 446C500 520 424 546 300 546C178 546 102 520 86 446Z" android:strokeColor="#462B1C" android:strokeWidth="17" android:strokeLineCap="butt" android:strokeLineJoin="round" />
+        <path android:pathData="M96 332a40 29 0 1 0 80 0a40 29 0 1 0 -80 0Z" android:fillColor="#E8695F" android:fillAlpha="0.5" />
+        <path android:pathData="M424 332a40 29 0 1 0 80 0a40 29 0 1 0 -80 0Z" android:fillColor="#E8695F" android:fillAlpha="0.5" />
+        <path android:pathData="M168 262a38 42 0 1 0 76 0a38 42 0 1 0 -76 0Z" android:fillColor="#462B1C" />
+        <path android:pathData="M201 260a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z" android:fillColor="#FFFFFF" />
+        <path android:pathData="M186.5 290a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" android:fillColor="#FFFFFF" android:fillAlpha="0.85" />
+        <path android:pathData="M356 262a38 42 0 1 0 76 0a38 42 0 1 0 -76 0Z" android:fillColor="#462B1C" />
+        <path android:pathData="M389 260a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z" android:fillColor="#FFFFFF" />
+        <path android:pathData="M374.5 290a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0Z" android:fillColor="#FFFFFF" android:fillAlpha="0.85" />
+        <path android:pathData="M285 346a15 18 0 1 0 30 0a15 18 0 1 0 -30 0Z" android:fillColor="#462B1C" />
+        <path android:pathData="M118 454H482C484 538 424 586 300 586C176 586 116 538 118 454Z" android:fillColor="#2F211A" android:strokeColor="#462B1C" android:strokeWidth="17" android:strokeLineCap="butt" android:strokeLineJoin="round" />
+        <path android:pathData="M150 484H450C448 502 442 518 431 530H169C158 518 152 502 150 484Z" android:fillColor="#4A3529" />
+        <path android:pathData="M180.5 506a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0Z" android:fillColor="#8CCB5E" />
+        <path android:pathData="M206.5 506a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0Z" android:fillColor="#8CCB5E" />
+        <path android:pathData="M232.5 506a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0Z" android:fillColor="#FFE08A" />
+        <path android:pathData="M306 494V518" android:fillColor="#000000" android:fillAlpha="0.9" android:strokeColor="#462B1C" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="miter" android:strokeAlpha="0.9" />
+        <path android:pathData="M326 494V518" android:fillColor="#000000" android:fillAlpha="0.9" android:strokeColor="#462B1C" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="miter" android:strokeAlpha="0.9" />
+        <path android:pathData="M346 494V518" android:fillColor="#000000" android:fillAlpha="0.9" android:strokeColor="#462B1C" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="miter" android:strokeAlpha="0.9" />
+        <path android:pathData="M366 494V518" android:fillColor="#000000" android:fillAlpha="0.9" android:strokeColor="#462B1C" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="miter" android:strokeAlpha="0.9" />
+        <path android:pathData="M386 494V518" android:fillColor="#000000" android:fillAlpha="0.9" android:strokeColor="#462B1C" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="miter" android:strokeAlpha="0.9" />
+        <path android:pathData="M406 494V518" android:fillColor="#000000" android:fillAlpha="0.9" android:strokeColor="#462B1C" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="miter" android:strokeAlpha="0.9" />
+        <path android:pathData="M115 436h370a17 17 0 0 1 17 17v0a17 17 0 0 1 -17 17h-370a17 17 0 0 1 -17 -17v0a17 17 0 0 1 17 -17Z" android:fillColor="#FFF4E4" android:strokeColor="#462B1C" android:strokeWidth="15" android:strokeLineCap="butt" android:strokeLineJoin="miter" />
+    </group>
+</vector>
