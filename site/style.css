@@ -144,6 +144,8 @@ dt{font-weight:700}dd{margin:0}
 .phones img:nth-child(1){transform:rotate(-7deg) translate(14px,22px)}.phones img:nth-child(2){z-index:2}.phones img:nth-child(3){transform:rotate(7deg) translate(-14px,22px)}
 .phones img:hover{transform:translateY(-10px) scale(1.04);z-index:3}
 
+.film{width:100%;height:auto;aspect-ratio:16/9;margin-top:clamp(32px,4vw,56px);border:5px solid var(--ink);border-radius:clamp(18px,2.6vw,34px);box-shadow:0 12px 0 var(--ink);background:var(--cocoa);object-fit:cover}.film+.fine{margin-top:34px}
+
 .install ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin:3em 0 2em;counter-reset:s}
 .install li{background:var(--panel);border:3px solid var(--line);border-radius:22px;padding:24px;min-width:0;counter-increment:s}
 .install li h3::before{content:counter(s);color:var(--pink);margin-right:.5em}

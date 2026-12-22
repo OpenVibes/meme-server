@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://openvibes.github.io/meme-server/"><b>Website</b></a> ·
   <a href="https://github.com/OpenVibes/meme-server/releases/latest/download/MemeServer-android.apk">Android APK</a> ·
+  <a href="https://github.com/OpenVibes/meme-server/releases/latest/download/MemeServer_demo.mp4">Film (14 s)</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#the-models">The models</a> ·
   <a href="#agents">Agents</a> ·
